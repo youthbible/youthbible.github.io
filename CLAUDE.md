@@ -14,7 +14,3 @@ GitHub Pages 정적 페이지. 병합 = 바로 공개 (배포 단계·검사 도
 - 30일 유지 토큰 (localStorage `rsv_keep_login`)·중복 클릭 방지·15초 넘으면 '다시 시도' = 유지
 - 도메인 바뀜 = GCP '승인된 JavaScript 원본' + 예약 설정 `GATEWAY_URL` 같이 (사용자)
 - 수집 개인정보 바뀜 = `privacy.html` 같이
-
-## 확인
-
-- 병합 직후 = 페이지 주소 응답 (PC RC `curl`, 클라우드 = proxy 막힘 가능). 로그인 실화면 = 사용자에게 선택 확인 1줄
